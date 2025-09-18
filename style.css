@@ -1,0 +1,9 @@
+.header{
+    display: flex;
+    background-color: bisque;
+    width: 1900px;
+    height: 100px;
+    font-size: x-large;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: lightblue;
+}
